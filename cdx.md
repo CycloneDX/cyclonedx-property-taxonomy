@@ -20,6 +20,7 @@ _Boolean value_ are `true` or `false`; case sensitive.
 | `cdx:device` | Namespace for properties specific to hardware devices. | [CycloneDX Core Working Group] | [cdx:device taxonomy](cdx/device.md) |
 | `cdx:esbuild` | Namespace for properties specific to the esbuild ecosystem. | [CycloneDX JavaScript Maintainers] | [cdx:esbuild taxonomy](cdx/esbuild.md) |
 | `cdx:gomod` | Namespace for properties specific to the Go Module ecosystem. | [CycloneDX Go Maintainers] | [cdx:gomod taxonomy](cdx/gomod.md) |
+| `cdx:java` | Namespace for properties specific to the Java platform, independent of the build tool or repository that delivered a component. | [CycloneDX Core Working Group] [CycloneDX Java Maintainers] | [cdx:java taxonomy](cdx/java.md) |
 | `cdx:lifecycle` | Namespace for properties specific to component and service lifecycles. | [CycloneDX Core Working Group] | [cdx:lifecycle taxonomy](cdx/lifecycle.md) |
 | `cdx:maven` | Namespace for properties specific to the Maven ecosystem. | [CycloneDX Maven Maintainers] [CycloneDX Gradle Maintainers] | [cdx:maven taxonomy](cdx/maven.md) |
 | `cdx:npm` | Namespace for properties specific to the Node NPM ecosystem. | [CycloneDX JavaScript Maintainers] | [cdx:npm taxonomy](cdx/npm.md) |
@@ -43,6 +44,7 @@ it will be reviewed by the team identified in the table above.
 [CycloneDX PHP Maintainers]: https://github.com/orgs/CycloneDX/teams/php-maintainers
 [CycloneDX Go Maintainers]: https://github.com/orgs/CycloneDX/teams/go-maintainers
 [CycloneDX Python Maintainers]: https://github.com/orgs/CycloneDX/teams/python-maintainers
+[CycloneDX Java Maintainers]: https://github.com/orgs/CycloneDX/teams/java-maintainers
 [CycloneDX JavaScript Maintainers]: https://github.com/orgs/CycloneDX/teams/javascript-maintainers
 [CycloneDX Rust Maintainers]: https://github.com/orgs/CycloneDX/teams/rust-maintainers
 [CycloneDX Maven Maintainers]: https://github.com/orgs/CycloneDX/teams/maven-maintainers
